@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, sou o Vitor Costa Santos 👋
 
-<!--
-**vitorfirehouse/vitorfirehouse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou jurista desde 2018, com trabalho em Direito de Imigração, e estou em transição para a área da programação. Atualmente frequento formação no CINEL (Lisboa), até julho de 2027.
 
-Here are some ideas to get you started:
+## O que estou a aprender
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C# / .NET
+- SQL (SQL Server)
+- Fundamentos de algoritmos e lógica de programação
+
+## O que procuro
+
+Uma oportunidade júnior 100% remota, que possa conciliar com o curso. A partir de agosto de 2027, também considero funções presenciais ou híbridas em Lisboa.
+
+## Repositórios de estudo
+
+- [13-exercicios-de-algoritimos-](https://github.com/vitorfirehouse/13-exercicios-de-algoritimos-) — exercícios de algoritmos em C#
+- [SQL-SERVER-](https://github.com/vitorfirehouse/SQL-SERVER-) — estudo de SQL Server (criação de tabelas)
+- [algorithms](https://github.com/vitorfirehouse/algorithms) — exemplos e demonstrações em C#
+- [MaratonaDevDojoVitorPraticandodoZero](https://github.com/vitorfirehouse/MaratonaDevDojoVitorPraticandodoZero) — prática de Java desde o zero
+- [howtologin](https://github.com/vitorfirehouse/howtologin) — exercício de login em consola em Java
+
+Estes repositórios são exercícios de aprendizagem e refletem o meu percurso de estudo.
+
+## Contacto
+
+- LinkedIn: https://www.linkedin.com/in/vitorfirehouse/
